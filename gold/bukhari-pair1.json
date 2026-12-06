@@ -1,0 +1,21 @@
+{
+  "pair_id": "bukhari-pair1",
+  "domain": "computer science (recommender systems)",
+  "paper_a": {
+    "title": "Neural Collaborative Filtering",
+    "authors": "Xiangnan He, Lizi Liao, Hanwang Zhang, Liqiang Nie, Xia Hu, Tat-Seng Chua",
+    "year": 2017,
+    "doi_or_url": "https://arxiv.org/abs/1708.05031"
+  },
+  "paper_b": {
+    "title": "Neural Collaborative Filtering vs. Matrix Factorization Revisited",
+    "authors": "Steffen Rendle, Walid Krichene, Li Zhang, John Anderson",
+    "year": 2020,
+    "doi_or_url": "https://arxiv.org/abs/2005.09683"
+  },
+  "conflicting_claim": "Replacing the dot product of matrix factorization with an MLP-learned similarity (MLP / NeuMF) improves top-K recommendation quality on MovieLens 1M and Pinterest.",
+  "conflict_type": "replication_failure",
+  "evidence_a": "Section 4.2 (Performance Comparison, RQ1), Figure 4: NeuMF has the best HR@10 and NDCG@10 on both datasets, about 4.5% and 4.9% better on average than eALS and BPR; GMF and MLP are also reported as strong.",
+  "evidence_b": "Section 3.3 (Results), Figure 2: on the same datasets, protocol and metrics, a properly tuned dot-product MF model beats MLP on every dataset, metric and embedding size, and beats NeuMF almost everywhere. Section 4 (Figure 3) shows an MLP needs a lot of capacity and data to approximate a dot product.",
+  "explanation": "Paper B reruns Paper A's experiments with the same data split and metrics but with a carefully tuned matrix factorization baseline. The claimed advantage of learned MLP similarity disappears: the plain dot product wins. Paper B attributes the original result to weak baseline tuning, not to the MLP being a better similarity function."
+}

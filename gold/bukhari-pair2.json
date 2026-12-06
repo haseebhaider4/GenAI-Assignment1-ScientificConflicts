@@ -1,0 +1,21 @@
+{
+  "pair_id": "bukhari-pair2",
+  "domain": "computer science (deep learning optimization)",
+  "paper_a": {
+    "title": "Batch Normalization: Accelerating Deep Network Training by Reducing Internal Covariate Shift",
+    "authors": "Sergey Ioffe, Christian Szegedy",
+    "year": 2015,
+    "doi_or_url": "https://arxiv.org/abs/1502.03167"
+  },
+  "paper_b": {
+    "title": "How Does Batch Normalization Help Optimization?",
+    "authors": "Shibani Santurkar, Dimitris Tsipras, Andrew Ilyas, Aleksander Madry",
+    "year": 2018,
+    "doi_or_url": "https://arxiv.org/abs/1805.11604"
+  },
+  "conflicting_claim": "Batch Normalization speeds up and stabilizes training because it reduces internal covariate shift (the change in the distribution of layer inputs during training).",
+  "conflict_type": "contradictory_results",
+  "evidence_a": "Section 2 (Towards Reducing Internal Covariate Shift) states the mechanism; Section 4.1, Figure 1(b,c): on MNIST, BN makes the input distribution of a sigmoid more stable over training and the network trains faster to higher accuracy.",
+  "evidence_b": "Section 2.1, Figure 2: 'noisy' BatchNorm, which deliberately injects time-varying mean/variance shift after normalization, trains almost as well as standard BatchNorm. Section 2.2, Figure 3: with a gradient-based measure of ICS, networks with BatchNorm show similar or even larger ICS. Section 3, Figure 4: BatchNorm instead makes the loss landscape smoother (better Lipschitzness and gradient predictiveness).",
+  "explanation": "Both papers agree that BatchNorm helps training; they disagree on why. Paper A credits the reduction of internal covariate shift, while Paper B shows that adding covariate shift back does not hurt BatchNorm and that BatchNorm does not even reduce ICS by their measure. Paper B proposes a smoother optimization landscape as the real mechanism."
+}

@@ -1,0 +1,8 @@
+{
+  "pair_id": "bukhari-pair2",
+  "strategy": "zero_shot",
+  "model": "openai/gpt-oss-20b",
+  "conflicting_claim": "Paper A claims Batch Normalization’s success stems from reducing internal covariate shift, whereas Paper B argues that its primary benefit is smoothing the optimization landscape, not distributional stability.",
+  "conflict_type": "contradictory_results",
+  "explanation": "Both papers agree that Batch Normalization accelerates training, but they attribute this effect to different mechanisms. Paper A attributes the improvement to the mitigation of internal covariate shift, implying that stabilizing layer‑input distributions is the key factor. Paper B, however, shows that the main advantage lies in the smoother loss surface and more predictable gradients, suggesting that distributional stability plays a minor role. This opposing explanation constitutes a direct conflict over the underlying cause of BatchNorm’s effectiveness."
+}

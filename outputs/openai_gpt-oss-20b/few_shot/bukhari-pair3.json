@@ -1,0 +1,8 @@
+{
+  "pair_id": "bukhari-pair3",
+  "strategy": "few_shot",
+  "model": "openai/gpt-oss-20b",
+  "conflicting_claim": "Hydroxychloroquine is an effective treatment for COVID‑19.",
+  "conflict_type": "contradictory_results",
+  "explanation": "Paper A reports that hydroxychloroquine, alone or with azithromycin, markedly reduces viral carriage in a small, non‑randomized cohort, suggesting clinical benefit. Paper B, a large randomized controlled trial, finds no mortality advantage and even a trend toward harm, indicating no therapeutic benefit. The disagreement stems from opposing findings on the same treatment rather than merely differing effect sizes or methods."
+}

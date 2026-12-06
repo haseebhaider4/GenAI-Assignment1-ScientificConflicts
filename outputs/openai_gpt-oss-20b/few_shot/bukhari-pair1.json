@@ -1,0 +1,8 @@
+{
+  "pair_id": "bukhari-pair1",
+  "strategy": "few_shot",
+  "model": "openai/gpt-oss-20b",
+  "conflicting_claim": "Paper A claims that replacing the inner product with a neural network (MLP) in collaborative filtering yields significant performance gains over matrix factorization, while Paper B argues that a properly tuned dot product outperforms MLPs and that MLPs are impractical for production.",
+  "conflict_type": "methodological_disagreement",
+  "explanation": "Paper A presents a neural collaborative filtering framework that uses an MLP to learn user‑item interactions and reports substantial improvements on two datasets. Paper B revisits the same experiments, showing that with careful hyperparameter tuning a simple dot product can achieve better results, that MLPs struggle to approximate a dot product, and that they incur higher computational costs. The disagreement stems from different experimental setups, hyperparameter choices, and practical considerations, leading to opposite conclusions about the effectiveness of MLPs versus dot products in recommendation systems."
+}

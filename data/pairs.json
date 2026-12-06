@@ -1,0 +1,17 @@
+[
+  {
+    "pair_id": "bukhari-pair1",
+    "paper_a": {"source": "arxiv", "id": "1708.05031"},
+    "paper_b": {"source": "arxiv", "id": "2005.09683"}
+  },
+  {
+    "pair_id": "bukhari-pair2",
+    "paper_a": {"source": "arxiv", "id": "1502.03167"},
+    "paper_b": {"source": "arxiv", "id": "1805.11604"}
+  },
+  {
+    "pair_id": "bukhari-pair3",
+    "paper_a": {"source": "medrxiv", "id": "10.1101/2020.03.16.20037135"},
+    "paper_b": {"source": "europepmc", "id": "PMC7556338"}
+  }
+]

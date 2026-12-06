@@ -1,0 +1,8 @@
+{
+  "pair_id": "bukhari-pair3",
+  "strategy": "zero_shot",
+  "model": "openai/gpt-oss-20b",
+  "conflicting_claim": "Hydroxychloroquine reduces viral load and improves COVID‑19 outcomes versus no benefit or harm in hospitalized patients",
+  "conflict_type": "contradictory_results",
+  "explanation": "Paper A reports a significant reduction in viral carriage at day 6 in a small, single‑arm, open‑label trial of 20 patients, especially when azithromycin is added, suggesting clinical benefit. Paper B, a large randomized controlled trial of 1561 hospitalized patients, found no mortality benefit and a trend toward worse outcomes, with no improvement in viral clearance. The discordance stems from differences in study design, patient severity, sample size, and primary endpoints, leading to opposing conclusions about hydroxychloroquine efficacy."
+}

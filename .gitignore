@@ -1,0 +1,5 @@
+.env
+__pycache__/
+*.pyc
+# Full-text PDFs are downloaded locally for Assignment 2 and not redistributed
+data/papers/

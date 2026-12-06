@@ -1,0 +1,10 @@
+pair_id,strategy,claim_correct,explanation_score,notes
+bukhari-pair1,zero_shot,yes,4,Finds the tuning issue but frames it as opposite findings instead of a failed re-run
+bukhari-pair2,zero_shot,yes,4,Correct mechanism dispute; no mention that BN does not even reduce ICS
+bukhari-pair3,zero_shot,partial,3,"Calls Gautret single-arm (it had controls) and claims RECOVERY found no improvement in viral clearance, which RECOVERY did not measure"
+bukhari-pair1,few_shot,yes,4,Good summary of the re-run but labels it a methods difference
+bukhari-pair2,few_shot,yes,3,Claim right but invents a 'different definitions' reason for the conflict
+bukhari-pair3,few_shot,yes,3,Explicitly rejects the methods explanation even though design is the main driver
+bukhari-pair1,structured,yes,5,Matches the gold label: re-run with tuned baseline does not reproduce the gain
+bukhari-pair2,structured,yes,4,Correct; misses the noisy-BatchNorm experiment (not in the abstract)
+bukhari-pair3,structured,partial,4,"Names design, sample size and endpoint; claim is phrased as a reconciliation; 'broader patient group' is a guess"

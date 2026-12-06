@@ -1,0 +1,8 @@
+{
+  "pair_id": "bukhari-pair1",
+  "strategy": "zero_shot",
+  "model": "openai/gpt-oss-20b",
+  "conflicting_claim": "Neural network-based interaction functions (MLPs) improve recommendation performance over dot product matrix factorization.",
+  "conflict_type": "contradictory_results",
+  "explanation": "Paper A reports that replacing the inner product with an MLP yields significant gains on two real‑world datasets, implying that learned similarities outperform traditional dot‑product MF. Paper B re‑examines the same setting with a more exhaustive hyper‑parameter search and finds that a properly tuned dot‑product model actually outperforms the MLP, arguing that MLPs are difficult to train and computationally expensive. The disagreement stems from differing experimental setups—particularly hyper‑parameter tuning, evaluation protocols, and computational constraints—leading to opposite conclusions about the effectiveness of MLP‑based interaction functions."
+}

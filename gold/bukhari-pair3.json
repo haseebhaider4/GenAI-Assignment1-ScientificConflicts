@@ -1,0 +1,21 @@
+{
+  "pair_id": "bukhari-pair3",
+  "domain": "medicine (COVID-19 clinical trials)",
+  "paper_a": {
+    "title": "Hydroxychloroquine and Azithromycin as a treatment of COVID-19: preliminary results of an open-label non-randomized clinical trial",
+    "authors": "Philippe Gautret, Jean-Christophe Lagier, Philippe Parola, et al.",
+    "year": 2020,
+    "doi_or_url": "https://doi.org/10.1101/2020.03.16.20037135"
+  },
+  "paper_b": {
+    "title": "Effect of Hydroxychloroquine in Hospitalized Patients with Covid-19",
+    "authors": "The RECOVERY Collaborative Group (Peter Horby, Marion Mafham, et al.)",
+    "year": 2020,
+    "doi_or_url": "https://doi.org/10.1056/NEJMoa2022926"
+  },
+  "conflicting_claim": "Hydroxychloroquine is an effective treatment for COVID-19.",
+  "conflict_type": "methodological_disagreement",
+  "evidence_a": "Section 3 (Results), Table 2 and Figures 1-2: in an open-label, non-randomized study of 36 analysed patients (20 treated, 16 controls from other centres), 70% of treated patients had a negative nasopharyngeal PCR at day 6 vs. 12.5% of controls (p=0.001); 100% with added azithromycin. Six treated patients who went to ICU, died or stopped treatment were excluded from the analysis.",
+  "evidence_b": "Results, 'Primary outcome' and Figure 2: in a randomized, controlled trial of 1561 hydroxychloroquine patients vs. 3155 usual-care patients, 28-day mortality was 27.0% vs. 25.0% (rate ratio 1.09, 95% CI 0.97-1.23, P=0.15); similar results in all six pre-specified subgroups (Figure 3).",
+  "explanation": "Paper A reports a large benefit of hydroxychloroquine, but from a small, open-label, non-randomized study with a surrogate outcome (viral clearance) and treated patients with bad outcomes removed from the analysis. Paper B is a large randomized trial with a hard clinical outcome (28-day death) and finds no benefit. The conflict is driven mainly by study design and endpoint choice; the different outcomes also mean the papers do not measure exactly the same thing."
+}
